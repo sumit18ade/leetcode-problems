@@ -15,11 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0015-3sum) |
 | [0137-single-number-ii](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0137-single-number-ii) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0015-3sum) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Simulation
 |  |
@@ -66,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0338-counting-bits) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
