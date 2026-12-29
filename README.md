@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1009-complement-of-base-10-integer](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1009-complement-of-base-10-integer) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [2595-number-of-even-and-odd-bits](https://github.com/sumyaopratar123/leetcode-problems/tree/master/2595-number-of-even-and-odd-bits) |
 ## Divide and Conquer
 |  |
 | ------- |
