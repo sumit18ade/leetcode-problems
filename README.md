@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0367-valid-perfect-square) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0018-4sum) |
+| [0202-happy-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0202-happy-number) |
 ## Enumeration
 |  |
 | ------- |
@@ -95,4 +97,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0204-count-primes) |
+## Hash Table
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
