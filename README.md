@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0018-4sum) |
 | [0137-single-number-ii](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0137-single-number-ii) |
 | [0204-count-primes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0283-move-zeroes) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Sorting
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0018-4sum) |
 | [0202-happy-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0283-move-zeroes) |
 ## Enumeration
 |  |
 | ------- |
