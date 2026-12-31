@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0367-valid-perfect-square) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Array
 |  |
 | ------- |
