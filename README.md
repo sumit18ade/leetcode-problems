@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0283-move-zeroes) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1672-richest-customer-wealth](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1672-richest-customer-wealth) |
 ## Sorting
 |  |
 | ------- |
@@ -133,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0387-first-unique-character-in-a-string) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
