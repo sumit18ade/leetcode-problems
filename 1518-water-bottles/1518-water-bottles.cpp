@@ -8,7 +8,6 @@ public:
             int newBottles = empty/numExchange;
             total += newBottles;
 
-
             empty = empty % numExchange + newBottles;
 
 
