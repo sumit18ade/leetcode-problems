@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0367-valid-perfect-square) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1518-water-bottles](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/sumyaopratar123/leetcode-problems/tree/master/2235-add-two-integers) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0693-binary-number-with-alternating-bits](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1009-complement-of-base-10-integer) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sumyaopratar123/leetcode-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2595-number-of-even-and-odd-bits](https://github.com/sumyaopratar123/leetcode-problems/tree/master/2595-number-of-even-and-odd-bits) |
 ## Divide and Conquer
