@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/sumyaopratar123/leetcode-problems/tree/master/0168-excel-sheet-column-title) |
